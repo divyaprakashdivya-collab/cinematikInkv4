@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f9f4eb"/>
+    <stop offset="100%" stop-color="#efe4d4"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f3e3cd"/>
+    <stop offset="45%" stop-color="#c69665"/>
+    <stop offset="100%" stop-color="#7f332f"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect x="42" y="42" width="1116" height="546" rx="34" fill="#fbf8f2" stroke="#d6cab8"/>
+<text x="86" y="140" font-family="Cormorant Garamond, serif" font-size="78" fill="#171411">Other content is noise.</text>
+<text x="86" y="220" font-family="Cormorant Garamond, serif" font-size="78" fill="#7f332f">This is cinematic storytelling.</text>
+<text x="88" y="286" font-family="Inter, Arial, sans-serif" font-size="30" fill="#6d6256">CinematikInk turns ideas into websites, scripts, reels, decks and brand narratives.</text>
+<g transform="translate(810 150)">
+<rect x="0" y="0" width="260" height="260" rx="34" fill="#181310"/>
+<path d="M196 58c-15-13-33-20-56-20-45 0-80 33-80 78s35 78 80 78c23 0 41-7 56-20l-13-19c-10 8-24 14-43 14-32 0-55-22-55-53s23-53 55-53c19 0 33 6 43 14l13-19Z" fill="url(#gold)"/>
+<path d="M161 68h22v96h-22z" fill="#f4ede4"/>
+<circle cx="140" cy="116" r="16" fill="#f4ede4"/>
+</g>
+</svg>

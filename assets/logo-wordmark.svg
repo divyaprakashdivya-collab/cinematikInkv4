@@ -1,0 +1,7 @@
+<svg width="520" height="110" viewBox="0 0 520 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="516" height="106" rx="24" stroke="#B78A58" stroke-opacity="0.35"/>
+  <path d="M45 80V30H78" stroke="#8C3B3B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="45" cy="55" r="9" fill="#8C3B3B" fill-opacity="0.9"/>
+  <text x="86" y="69" fill="#111111" font-size="46" font-family="Georgia, 'Times New Roman', serif" letter-spacing="0.5">CinematikInk</text>
+  <text x="88" y="92" fill="#8B6F47" font-size="12" font-family="Arial, sans-serif" letter-spacing="3">AI-POWERED CINEMATIC STORYTELLING</text>
+</svg>

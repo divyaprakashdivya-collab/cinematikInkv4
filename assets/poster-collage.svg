@@ -1,0 +1,30 @@
+<svg width="760" height="900" viewBox="0 0 760 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="900" rx="40" fill="#EEE5D6"/>
+  <rect x="42" y="38" width="676" height="228" rx="34" fill="#171514"/>
+  <text x="80" y="112" fill="#F5F1E8" font-size="28" font-family="Arial, sans-serif" letter-spacing="2">THE STORY-FIRST STUDIO</text>
+  <text x="80" y="170" fill="#F5F1E8" font-size="58" font-family="Georgia, serif">AI helps us move faster.</text>
+  <text x="80" y="234" fill="#D7C7B3" font-size="52" font-family="Georgia, serif">Storytelling makes it stay.</text>
+  <rect x="42" y="306" width="202" height="318" rx="30" fill="#CDBBA3"/>
+  <rect x="279" y="306" width="202" height="318" rx="30" fill="#EDE4D8" stroke="#111111" stroke-opacity="0.08"/>
+  <rect x="516" y="306" width="202" height="318" rx="30" fill="#D9C5B0"/>
+  <circle cx="143" cy="420" r="68" fill="#111111" fill-opacity="0.12"/>
+  <path d="M119 431C129 401 160 387 184 389" stroke="#111111" stroke-width="6" stroke-linecap="round"/>
+  <path d="M108 490C135 512 174 513 202 489" stroke="#111111" stroke-width="6" stroke-linecap="round"/>
+  <text x="74" y="560" fill="#111111" font-size="28" font-family="Georgia, serif">Vision</text>
+  <text x="74" y="595" fill="#4A433B" font-size="18" font-family="Arial, sans-serif">Big picture. Emotional angle. Audience pull.</text>
+  <rect x="331" y="350" width="96" height="132" rx="20" fill="#111111" fill-opacity="0.08"/>
+  <rect x="350" y="372" width="58" height="16" rx="8" fill="#8C3B3B"/>
+  <rect x="350" y="402" width="58" height="10" rx="5" fill="#111111" fill-opacity="0.18"/>
+  <rect x="350" y="424" width="42" height="10" rx="5" fill="#111111" fill-opacity="0.18"/>
+  <text x="313" y="560" fill="#111111" font-size="28" font-family="Georgia, serif">Craft</text>
+  <text x="313" y="595" fill="#4A433B" font-size="18" font-family="Arial, sans-serif">Scripting, structure, visuals and AI-assisted exploration.</text>
+  <path d="M555 408C555 364 591 328 635 328C679 328 715 364 715 408V493H555V408Z" fill="#111111" fill-opacity="0.12"/>
+  <path d="M591 411L635 369L679 411" stroke="#8C3B3B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M635 369V476" stroke="#8C3B3B" stroke-width="6" stroke-linecap="round"/>
+  <text x="549" y="560" fill="#111111" font-size="28" font-family="Georgia, serif">Impact</text>
+  <text x="549" y="595" fill="#4A433B" font-size="18" font-family="Arial, sans-serif">Final output designed to land, linger and convert.</text>
+  <rect x="42" y="664" width="676" height="182" rx="28" fill="#FFFDF8" stroke="#111111" stroke-opacity="0.08"/>
+  <text x="76" y="724" fill="#8C3B3B" font-size="16" font-family="Arial, sans-serif" letter-spacing="3">WHAT WE BUILD</text>
+  <text x="76" y="780" fill="#111111" font-size="34" font-family="Georgia, serif">Reels. Scripts. Websites. Decks. Campaign stories.</text>
+  <text x="76" y="820" fill="#5D564D" font-size="20" font-family="Arial, sans-serif">Not separate deliverables. One cinematic language across formats.</text>
+</svg>

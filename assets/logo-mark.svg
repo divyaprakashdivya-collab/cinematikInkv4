@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="CinematikInk logo mark">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f1dcc0"/>
+    <stop offset="55%" stop-color="#c38f5b"/>
+    <stop offset="100%" stop-color="#7f332f"/>
+  </linearGradient>
+</defs>
+<rect width="128" height="128" rx="28" fill="#181310"/>
+<path d="M94 33c-8-7-18-11-30-11-24 0-42 18-42 42s18 42 42 42c12 0 22-4 30-11l-7-10c-6 5-13 8-23 8-18 0-30-12-30-29s12-29 30-29c9 0 17 3 23 8l7-10Z" fill="url(#g)"/>
+<path d="M75 38h12v52H75z" fill="#f4ede4"/>
+<circle cx="64" cy="64" r="9" fill="#f4ede4"/>
+</svg>

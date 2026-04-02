@@ -1,0 +1,13 @@
+<svg width="760" height="820" viewBox="0 0 760 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="820" rx="36" fill="#171514"/>
+  <rect x="44" y="44" width="672" height="732" rx="30" fill="#241F1A" stroke="#B78A58" stroke-opacity="0.35"/>
+  <circle cx="382" cy="306" r="124" fill="#3B322B"/>
+  <path d="M382 186C432 186 470 226 470 274C470 304 455 334 432 351C453 367 468 394 468 424V464H296V424C296 394 311 367 332 351C309 334 294 304 294 274C294 226 332 186 382 186Z" fill="#EADFCF" fill-opacity="0.16"/>
+  <circle cx="338" cy="274" r="10" fill="#B78A58" fill-opacity="0.35"/>
+  <circle cx="426" cy="274" r="10" fill="#B78A58" fill-opacity="0.35"/>
+  <path d="M343 332C362 348 402 348 421 332" stroke="#B78A58" stroke-width="6" stroke-linecap="round"/>
+  <rect x="120" y="542" width="520" height="140" rx="26" fill="#F5F1E8"/>
+  <text x="154" y="598" fill="#111111" font-size="18" font-family="Arial, sans-serif" letter-spacing="3">FOUNDER NOTE</text>
+  <text x="154" y="644" fill="#111111" font-size="36" font-family="Georgia, serif">Story first. Tool second.</text>
+  <text x="154" y="675" fill="#5D564D" font-size="18" font-family="Arial, sans-serif">Built for brands, creators and ideas that deserve a more cinematic way of being seen.</text>
+</svg>

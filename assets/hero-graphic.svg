@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 780">
+<defs>
+  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f0dfc7"/>
+    <stop offset="45%" stop-color="#c49162"/>
+    <stop offset="100%" stop-color="#7f332f"/>
+  </linearGradient>
+  <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f7f0e7" stop-opacity=".95"/>
+    <stop offset="100%" stop-color="#f7f0e7" stop-opacity=".22"/>
+  </linearGradient>
+  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="7" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect width="780" height="780" fill="none"/>
+<g opacity=".2">
+  <circle cx="390" cy="390" r="300" fill="none" stroke="#c49162"/>
+  <circle cx="390" cy="390" r="250" fill="none" stroke="#6b5340"/>
+  <circle cx="390" cy="390" r="200" fill="none" stroke="#c49162"/>
+</g>
+<g stroke="url(#g1)" stroke-width="4" fill="none" stroke-linecap="round">
+  <path d="M110 180c90-36 175-56 255-60 120-5 230 26 304 86"/>
+  <path d="M124 594c92 36 190 54 282 50 109-4 191-34 266-84"/>
+  <path d="M160 390h458"/>
+</g>
+<g fill="#f7f0e7" opacity=".9">
+  <circle cx="174" cy="390" r="11"/>
+  <circle cx="390" cy="390" r="13"/>
+  <circle cx="606" cy="390" r="11"/>
+</g>
+<g transform="translate(224 222)">
+  <rect x="0" y="0" width="330" height="210" rx="30" fill="#f8f1e8" opacity=".08" stroke="#f7efe4" stroke-opacity=".22"/>
+  <rect x="26" y="24" width="278" height="160" rx="24" fill="none" stroke="url(#g2)" stroke-width="2"/>
+  <text x="48" y="78" fill="#f7efe4" opacity=".9" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Idea</text>
+  <text x="172" y="78" fill="#f7efe4" opacity=".9" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Narrative</text>
+  <text x="48" y="148" fill="#f7efe4" opacity=".9" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Motion</text>
+  <text x="196" y="148" fill="#f7efe4" opacity=".9" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Action</text>
+  <path d="M112 68h44M248 68h44M144 138h68" stroke="#f0dfc7" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g filter="url(#glow)">
+  <circle cx="390" cy="390" r="74" fill="url(#g1)" opacity=".25"/>
+  <path d="M438 296c-14-12-29-19-48-19-39 0-70 30-70 69s31 69 70 69c19 0 34-6 48-18l-11-15c-9 7-20 11-35 11-26 0-45-18-45-47s19-47 45-47c15 0 26 4 35 11l11-14Z" fill="url(#g1)"/>
+  <path d="M408 306h18v85h-18z" fill="#f7efe4"/>
+  <circle cx="389" cy="347" r="14" fill="#f7efe4"/>
+</g>
+</svg>

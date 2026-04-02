@@ -1,0 +1,25 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="898" height="618" rx="32" fill="#F6F0E3" stroke="#111111" stroke-opacity="0.12"/>
+  <rect x="44" y="42" width="812" height="110" rx="24" fill="#111111"/>
+  <text x="76" y="90" fill="#F6F0E3" font-size="38" font-family="Georgia, serif">From Spark to Screen</text>
+  <text x="76" y="122" fill="#C9B8A0" font-size="18" font-family="Arial, sans-serif">How we move an idea into cinematic communication.</text>
+  <rect x="44" y="188" width="240" height="152" rx="26" fill="#fff" stroke="#111111" stroke-opacity="0.12"/>
+  <text x="70" y="238" fill="#8C3B3B" font-size="16" font-family="Arial, sans-serif" letter-spacing="3">01</text>
+  <text x="70" y="280" fill="#111111" font-size="32" font-family="Georgia, serif">Story Core</text>
+  <text x="70" y="316" fill="#5D564D" font-size="18" font-family="Arial, sans-serif">We identify the emotional truth, audience shift and the one thing the story must leave behind.</text>
+  <rect x="330" y="188" width="240" height="152" rx="26" fill="#fff" stroke="#111111" stroke-opacity="0.12"/>
+  <text x="356" y="238" fill="#B78A58" font-size="16" font-family="Arial, sans-serif" letter-spacing="3">02</text>
+  <text x="356" y="280" fill="#111111" font-size="32" font-family="Georgia, serif">AI Craft</text>
+  <text x="356" y="316" fill="#5D564D" font-size="18" font-family="Arial, sans-serif">We use AI where it sharpens ideation, speed, scale and visual possibility—without losing human tone.</text>
+  <rect x="616" y="188" width="240" height="152" rx="26" fill="#fff" stroke="#111111" stroke-opacity="0.12"/>
+  <text x="642" y="238" fill="#8C3B3B" font-size="16" font-family="Arial, sans-serif" letter-spacing="3">03</text>
+  <text x="642" y="280" fill="#111111" font-size="32" font-family="Georgia, serif">Screen Impact</text>
+  <text x="642" y="316" fill="#5D564D" font-size="18" font-family="Arial, sans-serif">We shape the final expression for reels, campaigns, websites, scripts, decks or branded storytelling.</text>
+  <path d="M280 264H330" stroke="#B78A58" stroke-width="3" stroke-dasharray="8 8"/>
+  <path d="M570 264H620" stroke="#B78A58" stroke-width="3" stroke-dasharray="8 8"/>
+  <rect x="44" y="390" width="812" height="170" rx="28" fill="#FFFDF9" stroke="#111111" stroke-opacity="0.08"/>
+  <text x="72" y="440" fill="#111111" font-size="30" font-family="Georgia, serif">What this means for you</text>
+  <text x="72" y="478" fill="#5D564D" font-size="20" font-family="Arial, sans-serif">Clearer positioning. Sharper messaging. More memorable output. Better movement from idea to audience response.</text>
+  <path d="M72 514H828" stroke="#111111" stroke-opacity="0.12"/>
+  <text x="72" y="548" fill="#8C3B3B" font-size="15" font-family="Arial, sans-serif" letter-spacing="2">CINEMATIKINK WORKFLOW</text>
+</svg>
